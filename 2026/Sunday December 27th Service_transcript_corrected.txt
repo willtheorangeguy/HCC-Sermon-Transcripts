@@ -1,0 +1,16 @@
+[0.00 → 1.18] Thank you.
+[3.92 → 4.04] Thank you.
+[30.00 → 59.98] Thank you.
+[60.00 → 89.98] Thank you.
+[90.00 → 119.98] Thank you.
+[120.00 → 149.98] Thank you.
+[150.00 → 179.98] Thank you.
+[180.00 → 209.98] Thank you.
+[210.00 → 239.98] Thank you.
+[240.00 → 269.98] Thank you.
+[270.00 → 299.98] Thank you.
+[300.00 → 329.98] Thank you.
+[330.00 → 359.98] Thank you.
+[360.00 → 389.98] Thank you.
+[390.00 → 419.98] Thank you.
+[420.00 → 422.00] Thank you.
