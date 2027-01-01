@@ -8,7 +8,7 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = "Continue"
 
 # Define the current year to skip
-$CurrentYear = 2026
+$CurrentYear = 2027
 
 # Colors for output
 $SuccessColor = "Green"

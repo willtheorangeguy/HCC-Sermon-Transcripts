@@ -6,7 +6,7 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Continue"
 
-$CurrentYear = 2026
+$CurrentYear = 2027
 
 $SuccessColor = "Green"
 $WarningColor = "Yellow"
